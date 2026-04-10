@@ -1,0 +1,32 @@
+.testimonials {
+  padding-top: 59px;
+  padding-bottom: 64px;
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    &:not(:last-child) {
+      border-right: 1px solid #c3c3c3;
+    }
+  }
+  &__nums {
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 110%;
+    text-align: center;
+    color: #596b86;
+    margin-bottom: 10px;
+  }
+  &__text {
+    font-family: var(--font2);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 133%;
+    letter-spacing: 0.02em;
+    color: #939393;
+  }
+}

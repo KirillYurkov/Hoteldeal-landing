@@ -1,0 +1,143 @@
+.check__form {
+  max-width: 475px;
+  padding: 103px 68px 103px 68px;
+  margin-top: -10px;
+  background-color: #f6fcfa;
+}
+.booking__form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: 340px;
+}
+.input__wrapper--in,
+.input__wrapper--out {
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  cursor: pointer;
+  border: none;
+  border-radius: 2px;
+  margin-bottom: 22px;
+  position: relative;
+}
+.booking__date--in,
+.booking__date--out {
+  color: var(--form-input1);
+  border: 1px solid var(--form-border);
+  background-image: url("../img/calendar.svg");
+  background-position:right 21px center;
+  background-repeat: no-repeat;
+  border-radius: 2px;
+  width: 100%;
+  padding: 18px 0 13px 14px;
+}
+.booking__select {
+  font-family: var(--font2);
+  width: 100%;
+  font-weight: 400;
+  font-size: 16px;
+  letter-spacing: 0.03em;
+  color: var(--form-input1);
+  appearance: none;
+  padding: 12px 0 13px 14px;
+  border: 1px solid var(--form-border);
+  border-radius: 2px;
+  margin-bottom: 40px;
+  padding: 12px 280px 12px 14px;
+  background-image: url("../img/arrow.svg");
+  background-repeat: no-repeat;
+  background-position: right 21px center;
+  padding-right: 20px; /* Добавляет отступ для стрелки */
+  font-family: var(--font);
+  & option {
+    appearance: none;
+  }
+}
+label {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 239%;
+  letter-spacing: 0.03em;
+  color: var(--form-title);
+  text-transform: uppercase;
+}
+.booking__btn{
+  // padding: 17px 98px;
+  width: 100%;
+  font-weight: 400;
+font-size: 14px;
+}
+.calendar1 {
+  display: none;
+}
+.calendar1.visible {
+  position: absolute;
+  left: 8px;
+  top: 30px;
+  display: flex;
+  flex-direction: column;
+  width: 220px;
+  background-color: rgb(108, 224, 108);
+  border: 1px solid #000;
+}
+.calendar2.visible {
+  position: absolute;
+  left: 10px;
+  top: 90px;
+  display: flex;
+  flex-direction: column;
+  width: 220px;
+  background-color: rgb(108, 224, 108);
+  border: 1px solid #000;
+}
+.calendar1__header,
+.calendar2__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 10px;
+}
+.calendar1__btns,
+.calendar2__btns {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 10px;
+  gap: 20px;
+}
+.calendar1__weekdays,
+.calendar2__weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.calendar1__weekday,
+.calendar2__weekday {
+  background-color: #a5a5a5;
+  /* padding: 10px; */
+}
+.calendar1__days,
+.calendar2__days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: auto;
+  background-color: #fff;
+}
+.calendar1__day,
+.calendar2__day {
+  display: inline-block;
+  text-align: center;
+cursor: pointer;
+  background-color: #fff;
+}
+.calendar1__day--current,
+.calendar2__day--current {
+  background-color: yellow;
+  border-radius: 50%;
+}

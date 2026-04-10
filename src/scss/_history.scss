@@ -1,0 +1,96 @@
+.history {
+  padding-top: 76px;
+  //   padding-left: 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  &-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 540px;
+    padding-top: 36px;
+    padding-left: 62px;
+    padding-right: 30px;
+    padding-bottom: 124px;
+    background-color: #f6fcfa;
+    @media screen and (max-width: 900px) {
+      margin: 0 auto;
+      padding-top: 100px;
+      padding-bottom: 100px;
+    }
+    &__title {
+      margin-bottom: 28px;
+      margin-top: 44px;
+      font-size: 40px;
+    }
+    &__desc {
+      font-family: var(--font2);
+      max-width: 416px;
+      font-size: 16px;
+      letter-spacing: 0.02em;
+      line-height: 132%;
+      margin-bottom: 44px;
+      @media screen and (max-width: 500px) {
+        font-size: 24px;
+      }
+    }
+    &__desc + p {
+      font-family: var(--font2);
+      margin-bottom: 16px;
+      @media screen and (max-width: 500px) {
+        font-size: 24px;
+      }
+    }
+    &__btns {
+      display: flex;
+      //   justify-content: space-between;
+      align-items: center;
+      gap: 42px;
+      max-width: 450px;
+      @media screen and (max-width: 500px) {
+        flex-direction: column;
+        margin-top: auto;
+      }
+    }
+    &__btn {
+      padding: 8px 24px;
+    }
+    &__btn--play {
+      position: relative;
+      margin-top: 10px;
+      padding-right: 100px;
+      &::after {
+        position: absolute;
+        content: "Watch video";
+        width: 98px;
+        height: 26px;
+        top: 50%;
+        right: 0;
+        transform: translatey(-50%);
+      }
+    }
+  }
+  .play {
+    width: 64px;
+    height: 64px;
+    &:hover {
+      fill: var(--btn-hover);
+    }
+  }
+  &__video {
+    flex: 1;
+    position: relative;
+    &::before {
+      position: absolute;
+      content: "";
+      width: 130px;
+      height: 130px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-image: url("../img/svg_multi/play3.svg");
+      background-repeat: no-repeat;
+    }
+  }
+}

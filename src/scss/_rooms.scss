@@ -1,0 +1,102 @@
+.room {
+  padding-top: 98px;
+  &__cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+  }
+  &__top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  &__title {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  &__desc {
+    max-width: 452px;
+    text-align: center;
+    margin-bottom: 44px;
+  }
+  &-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 350px;
+  }
+  &__price {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 183%;
+    color: var(--card-price);
+  }
+  &__night {
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--card-hight);
+  }
+}
+.room-card {
+  &__info {
+    padding-top: 32px;
+    padding-left: 22px;
+    padding-bottom: 16px;
+    border: 1px solid var(--form-btn-border);
+    // border-top: none;
+    width: 100%;
+  }
+  &__img {
+    margin-bottom: -4px;
+  }
+  &__title {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 24px;
+    // line-height: 150%;
+    color: #131313;
+    margin-bottom: 24px;
+  }
+  &__list {
+    display: flex;
+    // justify-content: space-between;
+    // align-items: center;
+    margin-bottom: -12px;
+    width: 100%;
+  }
+  &__item {
+    font-weight: 300;
+    font-size: 12px;
+    letter-spacing: 0.02em;
+    color: var(--card-desc);
+    // padding-left: 20px;
+    &--size {
+      width: 12px;
+      height: 20px;
+      background-image: url("../img/room-size.webp");
+      transform: translate(0, -50%);
+      background-repeat: no-repeat;
+      padding-left: 16px;
+       margin-right: 60px;
+    }
+
+    &--bed {
+      transform: translate(0, -50%);
+      background-image: url("../img/room-bed.webp");
+      background-repeat: no-repeat;
+      width: 18px;
+      height: 20px;
+      padding-left: 21px;
+      margin-right: 55px;
+    }
+    &--bath {
+      background-image: url("../img/room-bed.webp");
+      transform: translate(0, -50%);
+      background-repeat: no-repeat;
+      width: 18px;
+      height: 20px;
+      padding-left: 20px;
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "title": "Deluxe Contrast Room",
+      "size": "52&nbspsqm",
+      "bed": "1&nbspBed",
+      "bath": "1&nbspBathroom",
+      "alt": "room1",
+      "price": "$200",
+      "imgSrc": "../../img/room1.webp"
+    },
+    {
+      "id": 2,
+      "title": "Luxery Twin Room",
+      "size": "52&nbspsqm",
+      "bed": "2&nbspBed",
+      "bath": "1&nbspBathroom",
+      "alt": "room2",
+      "price": "$250",
+      "imgSrc": "../../img/room2.webp"
+    },
+    {
+      "id": 3,
+      "title": "Single Contrast Room",
+      "size": "52&nbspsqm",
+      "bed": "3&nbspBed",
+      "bath": "1&nbspBathroom",
+      "alt": "room3",
+      "price": "$280",
+      "imgSrc": "../../img/room3.webp"
+    }
+  ]
+}

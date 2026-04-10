@@ -1,0 +1,52 @@
+{
+  "customers": [
+    {
+      "id": 1,
+      "title": "Wade&nbspWarren",
+      "subtitle": "Louis Vuitton",
+      "desc": "Necessary to deliver white glove,fully managed campaigns that surpassindustry benchmarks.Take your careerto next level.",
+      "alt": "Wade Warren",
+      "imgSrc": "../../img/customer1.webp"
+    },
+    {
+      "id": 2,
+      "title": "Albert&nbspFlorise",
+      "subtitle": "Nintendo",
+       "desc": "Necessary to deliver white glove,fully managed campaigns that surpassindustry benchmarks.Take your careerto next level.",
+      "alt": "Albert Florise",
+      "imgSrc": "../../img/customer2.webp"
+    },
+    {
+      "id": 3,
+      "title": "Jenny&nbspWilson",
+      "subtitle": "Bank of America",
+       "desc": "Necessary to deliver white glove,fully managed campaigns that surpassindustry benchmarks.Take your careerto next level.",
+      "alt": "Jenny Wilson",
+      "imgSrc": "../../img/customer3.webp"
+    },
+    {
+      "id": 4,
+      "title": "Jenny&nbspWilson",
+      "subtitle": "Bank of America",
+       "desc": "Necessary to deliver white glove,fully managed campaigns that surpassindustry benchmarks.Take your careerto next level.",
+      "alt": "Jenny Wilson",
+      "imgSrc": "../../img/customer3.webp"
+    },
+      {
+      "id": 5,
+      "title": "Albert&nbspFlorise",
+      "subtitle": "Nintendo",
+       "desc": "Necessary to deliver white glove,fully managed campaigns that surpassindustry benchmarks.Take your careerto next level.",
+      "alt": "Albert Florise",
+      "imgSrc": "../../img/customer2.webp"
+    },
+      {
+      "id": 6,
+      "title": "Wade&nbspWarren",
+      "subtitle": "Louis Vuitton",
+      "desc": "Necessary to deliver white glove,fully managed campaigns that surpassindustry benchmarks.Take your careerto next level.",
+      "alt": "Wade Warren",
+      "imgSrc": "../../img/customer1.webp"
+    }
+  ]
+}

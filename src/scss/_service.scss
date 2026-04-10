@@ -1,0 +1,71 @@
+.service {
+    padding-top: 124px;
+    padding-bottom: 59px;
+  display: flex;
+  flex-direction: column;
+  //   align-items: center;
+  &__subtitle {
+    text-align: center;
+   margin-bottom: 20px;
+  }
+  &__title {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+  &-card{
+    padding: 40px 20px 24px 30px;
+    border: 1px solid #596b86;
+    border-radius: 2px;
+    max-width: 350px;
+  }
+  &-card__title{
+    font-weight: 400;
+    font-size: 24px;
+    color: #131313;
+    margin-bottom: 20px;
+  }
+  &-card__desc{
+    font-family: var(--font2);
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 171%;
+    letter-spacing: 0.02em;
+    color: #9b9b9b;
+    max-width: 289px;
+  }
+  &-card--pick {
+    background-image: url("../img/svg_multi/pick.svg");
+    background-position: right 30px top 18px;
+    background-repeat: no-repeat;
+  }
+  &-card--parking {
+    background-image: url("../img/svg_multi/parking.svg");
+    background-position: right 30px top 18px;
+    background-repeat: no-repeat;
+  }
+  &-card--room {
+    background-image: url("../img/svg_multi/room.svg");
+    background-position: right 30px top 18px;
+    background-repeat: no-repeat;
+  }
+  &-card--pool {
+    background-image: url("../img/svg_multi/swim.svg");
+    background-position: right 30px top 18px;
+    background-repeat: no-repeat;
+  }
+  &-card--internet {
+    background-image: url("../img/svg_multi/fibre.svg");
+    background-position: right 30px top 18px;
+    background-repeat: no-repeat;
+  }
+  &-card--breakfast {
+    background-image: url("../img/svg_multi/breakfast.svg");
+    background-position: right 30px top 18px;
+    background-repeat: no-repeat;
+  }
+}

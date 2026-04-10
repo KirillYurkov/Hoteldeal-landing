@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/main.min.css" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <header class="header">
+  <div class="header__container container">
+    <nav class="nav header-nav">
+      <a class="header__logo" href="#"
+        ><img src="../img/svg_multi/logo.svg" alt=""
+      /></a>
+      <button class="header__burger">
+        <span><span>
+      </button>
+      <ul class="header-nav__list">
+        <li class="header-nav__item">
+          <a href="#!" class="header-nav__link active">Home </a>
+        </li>
+        <li class="header-nav__item">
+          <a href="#!" class="header-nav__link"> Branch </a>
+        </li>
+        <li class="header-nav__item">
+          <a href="#!" class="header-nav__link"> Search </a>
+        </li>
+        <li class="header-nav__item">
+          <a href="#!" class="header-nav__link">About Us</a>
+        </li>
+        <li class="header-nav__item">
+          <a href="#!" class="header-nav__link">Pages</a>
+        </li>
+        <li class="header-nav__item">
+          <a href="#!" class="header-nav__link">Blog</a>
+        </li>
+      </ul>
+      <a href="#" class="btn--primary header-nav__btn ">Reservation</a>
+    </nav>
+    <div class="header-text">
+      <h1 class="header-text__title title--h1">
+       Discover a&nbsp;hotel that defies a&nbsp;new dimension of&nbsp;luxury.
+      </h1>
+      <p class="header-text__desc desc">
+        Lorem Ipsum is simply dummy text of the printing and typesetting
+        industry. Lorem Ipsum has been the industry's standard dummy.
+      </p>
+      <div class="header-text__btns">
+        <a href="#" class="header-text__btn btn--primary">Get Started</a>
+        <a href="#" class="header-text__btn--play">
+          <svg class="icons play">
+            <use xlink:href="./img/svg-multi.svg#play"></use>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+      <main class="main">
+        <section class="check">
+  <div class="container">
+    <h2 class="check__title title--h2">Check Availability</h2>
+    <p class="check__desc desc--h2">
+      It is a long established fact that a reader will be distracted by the
+      readable content of a page.
+    </p>
+    <div class="check__content">
+      <div class="check__img"><img src="../img/check.webp" alt="" /></div>
+      <div class="check__form">
+        <form class="booking__form" action="mail.php" method="POST">
+          <div class="input__wrapper--in">
+            <label for="booking__date">CHECK-IN </label>
+            <input
+              type="hidden"
+              class="hidden-date--in"
+              id="booking__date"
+              name="hidden-date--in"
+            />
+            <input
+              class="booking__date--in"
+              id="booking__date"
+              type="text"
+              name="date_in"
+              value=""
+              placeholder="21 Дек 2025"
+              required
+            />
+          </div>
+
+          <div class="input__wrapper--out">
+            <label for="booking__date--out">CHECK-OUT</label>
+            <input
+              type="hidden"
+              class="hidden-date--out"
+              id="booking__date"
+              name="hidden-date--out"
+            />
+            <input
+              class="booking__date--out"
+              id="booking__date"
+              type="text"
+              name="date_out"
+              value=""
+              placeholder="21 Янв 2026"
+            />
+          </div>
+          <div class="select__wrapper">
+            <label for="booking__select">GUESTS: </label>
+            <select
+              class="booking__select"
+              id="booking__select"
+              name="room"
+              required
+            >
+              <option value="1">1 room</option>
+              <option value="2">2 room</option>
+              <option value="3">3 room</option>
+            </select>
+            <input
+              class="booking__btn btn btn--prymary"
+              type="submit"
+              value="CHECK AVAILABILITY"
+            />
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+        <section class="room container">
+    <div class="room__top">
+
+        <h2 class="room__title title--h2">Our Most Populer Room</h2>
+        <p class="room__desc desc--h2">It is a long established fact that a reader will be distracted by the readable content of a page.</p>
+    </div>
+    <div class="room__cards">
+ 
+            
+    </div>
+    </section>
+        <section class="service container">
+    <span class="service__subtitle subtitle">OUR SERVICES</span>
+  <h2 class="service__title title--h2">Hotel Facilities</h2>
+  <ul class="service__list">
+    <li class="service__item">
+      <article class="service-card service-card--pick">
+        <h3 class="service-card__title">Pick up & Drop</h3>
+        <p class="service-card__desc">It is a long established fact that a reader will be distracted by the readable content of a page.</p>
+      </article>
+    </li>
+    <li class="service__item">
+      <article class="service-card service-card--parking">
+        <h3 class="service-card__title">Parking Space</h3>
+        <p class="service-card__desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+      </article>
+    </li>
+    <li class="service__item">
+      <article class="service-card service-card--room">
+        <h3 class="service-card__title">Room Services</h3>
+        <p class="service-card__desc">It is a long established fact that a reader will be distracted by the readable content of a page.</p>
+      </article>
+    </li>
+    <li class="service__item">
+      <article class="service-card service-card--pool">
+        <h3 class="service-card__title">Swimming Pool</h3>
+        <p class="service-card__desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+      </article>
+    </li>
+    <li class="service__item">
+      <article class="service-card service-card--internet">
+        <h3 class="service-card__title">Fibre Internet</h3>
+        <p class="service-card__desc">It is a long established fact that a reader will be distracted by the readable content of a page.</p>
+      </article>
+    </li>
+    <li class="service__item">
+      <article class="service-card service-card--breakfast">
+        <h3 class="service-card__title">Breakfast</h3>
+        <p class="service-card__desc">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+      </article>
+    </li>
+  </ul>
+</section>
+
+        <section class="testimonials container">
+      <h2 class="testimonials__title hidden">Testimonials</h2>
+  <ul class="testimonials__list">
+      <li class="testimonials__item">
+          <span class="testimonials__nums">302&nbsp+</span>
+          <span class="testimonials__text">Room & Suites</span>
+        </li>
+        <li class="testimonials__item">
+            <span class="testimonials__nums">25</span>
+            <span class="testimonials__text">Restaurant</span>
+        </li>
+        <li class="testimonials__item">
+          <span class="testimonials__nums">510&nbsp+</span>
+          <span class="testimonials__text">Exceptional Food</span>
+        </li>
+        <li class="testimonials__item">
+        <span class="testimonials__nums">65</span>
+    <span class="testimonials__text">Destination</span>
+  </li>
+  </ul>
+    </section>
+        <section class="history container">
+    <div class="history-text">
+      <h2 class="history-text__title title--h2">
+      Discover Our History
+      </h2>
+      <p class="history-text__desc desc--h2">
+       Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy.
+      </p>
+      <p class="history-text__desc desc--h2">
+        There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.
+      </p>
+      <div class="history-text__btns">
+        <a href="#" class="history-text__btn btn--primary">Explore More</a>
+        <a href="#" class="history-text__btn--play">
+          <svg class="icons play">
+            <use xlink:href="./img/svg-multi.svg#play"></use>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="history__video">
+        <img src="../img/history.jpg" alt="">
+    </div>
+    </section>
+        <section class="customers container">
+      <h2 class="customers__title title--h2">Our Happy Customers</h2>
+      <p class="customers__desc desc--h2">Know about our clients, we are a woldwide corporate brand</p>
+      <!-- Swiper -->
+      <div class="swiper customersSwiper">
+      <div class="swiper-wrapper">
+      
+      </div>
+      <!-- If we need pagination -->
+      <div class="swiper-pagination"></div>
+      <!-- If we need scrollbar -->
+      <div class="swiper-scrollbar"></div>
+      <!-- If we need navigation buttons -->
+      <div class="swiper_arrow-container">
+      <div class="swiper-button-prev _arrow_l"></div>
+      <div class="swiper-button-next _arrow_r"></div>
+      </div>
+      </div>
+    </section>
+    
+    </main>
+      
+    </div>
+    <script src="./js/swiper-bundle.min.js"></script>
+    <script src="./js/main.min.js"></script>
+  </body>
+</html>

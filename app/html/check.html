@@ -1,0 +1,70 @@
+<section class="check">
+  <div class="container">
+    <h2 class="check__title title--h2">Check Availability</h2>
+    <p class="check__desc desc--h2">
+      It is a long established fact that a reader will be distracted by the
+      readable content of a page.
+    </p>
+    <div class="check__content">
+      <div class="check__img"><img src="../img/check.webp" alt="" /></div>
+      <div class="check__form">
+        <form class="booking__form" action="mail.php" method="POST">
+          <div class="input__wrapper--in">
+            <label for="booking__date">CHECK-IN </label>
+            <input
+              type="hidden"
+              class="hidden-date--in"
+              id="booking__date"
+              name="hidden-date--in"
+            />
+            <input
+              class="booking__date--in"
+              id="booking__date"
+              type="text"
+              name="date_in"
+              value=""
+              placeholder="21 Дек 2025"
+              required
+            />
+          </div>
+
+          <div class="input__wrapper--out">
+            <label for="booking__date--out">CHECK-OUT</label>
+            <input
+              type="hidden"
+              class="hidden-date--out"
+              id="booking__date"
+              name="hidden-date--out"
+            />
+            <input
+              class="booking__date--out"
+              id="booking__date"
+              type="text"
+              name="date_out"
+              value=""
+              placeholder="21 Янв 2026"
+            />
+          </div>
+          <div class="select__wrapper">
+            <label for="booking__select">GUESTS: </label>
+            <select
+              class="booking__select"
+              id="booking__select"
+              name="room"
+              required
+            >
+              <option value="1">1 room</option>
+              <option value="2">2 room</option>
+              <option value="3">3 room</option>
+            </select>
+            <input
+              class="booking__btn btn btn--prymary"
+              type="submit"
+              value="CHECK AVAILABILITY"
+            />
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

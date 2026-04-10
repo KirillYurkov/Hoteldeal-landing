@@ -1,0 +1,84 @@
+.calendar1,
+.calendar2 {
+  display: none;
+}
+.calendar1.visible{
+  position: absolute;
+  left: 0;
+  top: 70px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background-color: rgb(108, 224, 108);
+  border: 1px solid #000;
+  z-index: 10;
+}
+.calendar2.visible {
+  position: absolute;
+  left: 0;
+  top: 70px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background-color: rgb(108, 224, 108);
+  border: 1px solid #000;
+  z-index: 10;
+}
+.calendar1__header,
+.calendar2__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 10px;
+  background-color: #dbfdd0;
+}
+.calendar1__date,
+.calendar2__date {
+  background-color: yellow;
+  padding: 5px;
+}
+.calendar1__btns,
+.calendar2__btns {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 10px;
+  gap: 20px;
+  background-color: blue;
+}
+.calendar1__weekdays,
+.calendar2__weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: red;
+  padding: 5px;
+}
+.calendar1__weekday,
+.calendar2__weekday {
+  background-color: #a5a5a5;
+}
+.calendar1__days,
+.calendar2__days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: auto;
+  background-color: brown;
+}
+.calendar1__day,
+.calendar2__day {
+  display: inline-block;
+  text-align: center;
+  cursor: pointer;
+  cursor: text;
+
+  background-color: #fff;
+}
+.calendar1__day--current,
+.calendar2__day--current {
+  background-color: rgb(255, 209, 176);
+  border-radius: 50%;
+  cursor: pointer;
+}
